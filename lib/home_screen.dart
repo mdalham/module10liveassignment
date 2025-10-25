@@ -31,7 +31,8 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.blue,
-        title: Text('Contact list', style: TextStyle(color: Colors.white)),
+        centerTitle: true,
+        title: Text('Contact list', style: TextStyle(color: Colors.white,fontWeight: FontWeight.bold,fontSize: 24)),
       ),
       body: SafeArea(
         child: Padding(
